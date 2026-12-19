@@ -1,0 +1,5 @@
+title: MindCoder
+description: MindCoder — the YouTube channel and apps by Md. Rabiul Alam. Java and Spring backends, offline-first tools, and the latest Lekhok builds for Windows and Android.
+url: https://mindcoderbd.github.io
+exclude:
+  - README.md

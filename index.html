@@ -1,0 +1,370 @@
+---
+---
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MindCoder — Java, offline-first tools &amp; Lekhok releases</title>
+<meta name="description" content="MindCoder — the YouTube channel and apps by Md. Rabiul Alam: Java and Spring backends, offline-first tools in Rust, Dart and Go, and the latest Lekhok builds for Windows and Android.">
+<meta name="author" content="Md. Rabiul Alam">
+<link rel="canonical" href="https://mindcoderbd.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MindCoder">
+<meta property="og:title" content="MindCoder — Md. Rabiul Alam's channel &amp; apps">
+<meta property="og:description" content="Java &amp; Spring backends, offline-first tools, and the latest Lekhok builds for Windows and Android.">
+<meta property="og:url" content="https://mindcoderbd.github.io/">
+<meta property="og:image" content="https://mindcoderbd.github.io/assets/img/photo.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MindCoder — Md. Rabiul Alam's channel &amp; apps">
+<meta name="twitter:description" content="Java &amp; Spring backends, offline-first tools, and the latest Lekhok builds for Windows and Android.">
+<meta name="twitter:image" content="https://mindcoderbd.github.io/assets/img/photo.jpg">
+<meta name="theme-color" content="#0d3b66">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "MindCoder",
+  "url": "https://mindcoderbd.github.io/",
+  "author": {
+    "@type": "Person",
+    "name": "Md. Rabiul Alam",
+    "url": "https://rjruet.github.io/",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "Islami Bank Bangladesh PLC" },
+    "sameAs": [
+      "https://github.com/rjruet",
+      "https://www.youtube.com/@MindCoderBd",
+      "https://www.linkedin.com/in/md-rabiul-alam-6382a833/",
+      "https://www.facebook.com/mralam1988"
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+
+<!-- Mobile top bar -->
+<header class="mobile-bar">
+  <div class="mobile-id">
+    <img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Md. Rabiul Alam">
+    <div><strong>MindCoder</strong><span>by Md. Rabiul Alam</span></div>
+  </div>
+  <button class="icon-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+</header>
+
+<div class="shell">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar" aria-label="MindCoder sidebar">
+    <button class="side-close" id="closeBtn" aria-label="Close navigation">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+
+    <div class="profile">
+      <div class="avatar-ring"><img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Md. Rabiul Alam"></div>
+      <p class="side-name">MindCoder</p>
+      <p class="side-role">Channel &amp; apps</p>
+      <p class="side-org">by Md. Rabiul Alam</p>
+      <span class="loc-pill"><span class="pulse"></span> Based in Bangladesh</span>
+    </div>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <span class="nav-label">Explore</span>
+      <a class="nav-link active" href="#home" data-nav="home">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Home
+      </a>
+      <a class="nav-link" href="#topics" data-nav="topics">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        Topics
+      </a>
+      <a class="nav-link" href="#lekhok" data-nav="lekhok">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        Lekhok <span class="nav-count">Latest app</span>
+      </a>
+      <a class="nav-link" href="#about" data-nav="about">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></svg>
+        About
+      </a>
+      <a class="nav-link" href="#links" data-nav="links">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        Links &amp; contact
+      </a>
+    </nav>
+
+    <div class="side-foot">
+      <a class="cmd-btn" href="https://rjruet.github.io/" target="_blank" rel="noopener">
+        <span style="display:inline-flex;align-items:center;gap:8px">
+          <svg class="ico" style="width:15px;height:15px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          Owner portfolio
+        </span>
+        <kbd>rjruet &#8599;</kbd>
+      </a>
+      <div class="side-actions">
+        <div class="socials">
+          <a class="icon-btn" href="https://github.com/rjruet" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.youtube.com/@MindCoderBd" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.facebook.com/mralam1988" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle light or dark theme">
+          <svg class="ico moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="ico sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>
+          <span id="themeLabel">Dark</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Content -->
+  <main class="content">
+
+    <!-- HOME -->
+    <section id="home" class="section hero" aria-label="Introduction">
+      <div class="hero-copy">
+        <p class="eyebrow">MindCoder &middot; YouTube channel &amp; apps</p>
+        <h1 class="hero-title">Mind<span class="grad">Coder</span>.</h1>
+        <p class="hero-role">Code, apps and offline-first tools by <strong>Md. Rabiul Alam</strong></p>
+        <p class="hero-sub">MindCoder is my YouTube channel and home for what I build — Java and Spring backends, offline-first apps in Rust, Dart and Go, and the latest Lekhok builds for Windows and Android.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.youtube.com/@MindCoderBd" target="_blank" rel="noopener">
+            Subscribe on YouTube
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+          <a class="btn btn-glass" href="https://rjruet.github.io/" target="_blank" rel="noopener">
+            Owner portfolio
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong id="heroVersion">0.1.32</strong><span id="heroVersionNote">Latest Lekhok build &middot; preview</span></div>
+          <div class="stat"><strong>2</strong><span>Release platforms &mdash; Windows &amp; Android</span></div>
+          <div class="stat"><strong>0</strong><span>Accounts or telemetry in Lekhok</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait">
+          <img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Portrait of Md. Rabiul Alam">
+          <span class="portrait-tag"><span class="dot"></span> MindCoder &middot; @MindCoderBd</span>
+          <div class="portrait-chip"><strong>Md. Rabiul Alam</strong><span>rjruet.github.io</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPICS -->
+    <section id="topics" class="section" aria-labelledby="topics-title">
+      <div class="sec-head">
+        <span class="mono-tag">01 &middot; Topics</span>
+        <h2 id="topics-title">What the <span class="grad">channel covers</span></h2>
+        <p class="sec-sub">Four areas I keep coming back to — in videos and in the tools I ship.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg></span>
+            <h3>Java &amp; Spring backends</h3><span class="skill-num">01</span>
+          </div>
+          <p class="sec-sub" style="margin:-8px 0 14px;font-size:.86rem">Reactive services, secure APIs and relational data at national scale.</p>
+          <div class="chips">
+            <span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">Spring WebFlux</span><span class="chip">Spring Security</span><span class="chip">Apache Kafka</span><span class="chip">PostgreSQL</span><span class="chip">R2DBC</span><span class="chip">Flyway</span>
+          </div>
+        </article>
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
+            <h3>Offline-first tools</h3><span class="skill-num">02</span>
+          </div>
+          <p class="sec-sub" style="margin:-8px 0 14px;font-size:.86rem">Apps that run on the device people actually carry — fast and private by default.</p>
+          <div class="chips">
+            <span class="chip">Rust</span><span class="chip">Tauri</span><span class="chip">Dart</span><span class="chip">Flutter</span><span class="chip">Go</span><span class="chip">SQLite</span><span class="chip">Android IME</span>
+          </div>
+        </article>
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg></span>
+            <h3>Bengali writing tech</h3><span class="skill-num">03</span>
+          </div>
+          <p class="sec-sub" style="margin:-8px 0 14px;font-size:.86rem">On-device prediction, dictionaries and models for Bengali and English.</p>
+          <div class="chips">
+            <span class="chip">Lekhok</span><span class="chip">Predictive text</span><span class="chip">On-device models</span><span class="chip">Shared dictionary packs</span><span class="chip">Bengali &amp; English</span>
+          </div>
+        </article>
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+            <h3>Build &amp; release</h3><span class="skill-num">04</span>
+          </div>
+          <p class="sec-sub" style="margin:-8px 0 14px;font-size:.86rem">Public, versioned builds you can download and verify yourself.</p>
+          <div class="chips">
+            <span class="chip">Windows installer</span><span class="chip">Portable ZIP</span><span class="chip">Android APK</span><span class="chip">SHA-256 checksums</span><span class="chip">GitHub Releases</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- LEKHOK / LATEST APP -->
+    <section id="lekhok" class="section" aria-labelledby="lekhok-title">
+      <div class="sec-head">
+        <span class="mono-tag">02 &middot; Latest app</span>
+        <h2 id="lekhok-title">Lekhok — <span class="grad">latest app release</span></h2>
+        <p class="sec-sub">On-device predictive writing for Bengali and English — no account, no telemetry. Downloads point to the newest app build published in the public release repository.</p>
+      </div>
+      <article class="flagship">
+        <div class="flagship-top">
+          <span class="pill pill-cyan">&#9670; Latest app release</span>
+          <span class="pill pill-muted" id="lekhokTag">v0.1.32-preview</span>
+          <span class="pill pill-muted" id="lekhokDate">Published 19 Dec 2026</span>
+          <span class="pill pill-muted">Preview build &middot; unsigned Windows &middot; debug Android</span>
+        </div>
+        <h3>Lekhok</h3>
+        <p class="flagship-sub">On-device predictive writing &middot; Windows x64 &amp; Android &middot; Public release repo: rjruet/compilot-release</p>
+        <p class="flagship-desc">Lekhok is an offline-first predictive writing tool for Bengali and English that needs no account and sends no telemetry. Every public build is published in the compilot-release repository as a Windows installer, portable ZIP and Android APK, together with SHA-256 checksums and signing notes.</p>
+        <ul class="feat-grid">
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Windows installer</strong> — x64 setup .exe for a standard install.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Portable ZIP</strong> — run Lekhok from a folder without installing.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Android APK</strong> — debug-signed preview build for Android phones.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>On-device dictionary</strong> — local and shared dictionary completion, no account needed.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Preview channel</strong> — Windows artifacts are unsigned; Android builds are debug-signed.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Checksums included</strong> — SHA256SUMS.txt and signing notes ship with each release.</span></li>
+        </ul>
+        <div class="flagship-stats">
+          <div class="fstat"><strong id="lekhokVersionStat">v0.1.32-preview</strong><span>Latest version</span></div>
+          <div class="fstat"><strong id="lekhokDateStat">19 Dec 2026</strong><span>Published</span></div>
+          <div class="fstat"><strong>Windows &middot; Android</strong><span>Platforms</span></div>
+        </div>
+        <div class="flagship-links">
+          <a class="btn btn-primary" id="dlSetup" href="https://github.com/rjruet/compilot-release/releases/download/v0.1.32-preview/Lekhok_0.1.32-preview_x64-setup.exe" target="_blank" rel="noopener">Windows installer (.exe) &#8599;</a>
+          <a class="btn btn-glass" id="dlPortable" href="https://github.com/rjruet/compilot-release/releases/download/v0.1.32-preview/Lekhok_0.1.32-preview_x64-portable.zip" target="_blank" rel="noopener">Portable (.zip) &#8599;</a>
+          <a class="btn btn-glass" id="dlApk" href="https://github.com/rjruet/compilot-release/releases/download/v0.1.32-preview/Lekhok_0.1.32-preview_android-debug.apk" target="_blank" rel="noopener">Android APK &#8599;</a>
+          <a class="btn btn-glass" id="lekhokRelease" href="https://github.com/rjruet/compilot-release/releases/tag/v0.1.32-preview" target="_blank" rel="noopener">Release notes &#8599;</a>
+          <a class="btn btn-glass" href="https://github.com/rjruet/compilot-release/releases" target="_blank" rel="noopener">All releases &#8599;</a>
+        </div>
+      </article>
+      <div class="repo-result-meta" style="margin:12px 2px 0">
+        <span id="releaseStatus">Latest app release: v0.1.32-preview &middot; static fallback</span>
+        <span>source: github.com/rjruet/compilot-release</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="sec-head">
+        <span class="mono-tag">03 &middot; About</span>
+        <h2 id="about-title">About <span class="grad">MindCoder</span></h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card glass card-sheen">
+          <p><strong>MindCoder</strong> is the YouTube channel of <strong>Md. Rabiul Alam</strong>, a software engineer at <strong>Islami Bank Bangladesh PLC</strong> based in Bangladesh.</p>
+          <p>On the channel and in these apps I focus on <strong>Java and Spring backends</strong>, <strong>offline-first tools</strong> in Rust, Dart and Go, and <strong>Bengali writing technology</strong> such as Lekhok.</p>
+          <p>Everything here links back to my <strong>owner portfolio</strong> and the public release repositories on GitHub.</p>
+          <div class="value-chips">
+            <span class="value-chip">Java 21</span>
+            <span class="value-chip">Spring WebFlux</span>
+            <span class="value-chip">offline-first</span>
+            <span class="value-chip">no telemetry</span>
+            <span class="value-chip">Bengali &amp; English</span>
+            <span class="value-chip">Windows &amp; Android</span>
+          </div>
+        </article>
+        <div class="info-stack">
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></svg></span>
+            <div><small>Host</small><strong>Md. Rabiul Alam</strong></div>
+          </div>
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <div><small>Owner site</small><strong><a href="https://rjruet.github.io/" target="_blank" rel="noopener">rjruet.github.io &#8599;</a></strong></div>
+          </div>
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></span>
+            <div><small>YouTube</small><strong><a href="https://www.youtube.com/@MindCoderBd" target="_blank" rel="noopener">@MindCoderBd &#8599;</a></strong></div>
+          </div>
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+            <div><small>Focus</small><strong>Reactive Java &middot; offline-first &middot; Bengali tools</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINKS -->
+    <section id="links" class="section" aria-labelledby="links-title">
+      <div class="sec-head">
+        <span class="mono-tag">04 &middot; Links &amp; contact</span>
+        <h2 id="links-title">Find MindCoder <span class="grad">around the web</span></h2>
+      </div>
+      <div class="links-grid">
+        <a class="link-card glass card-sheen" href="https://www.youtube.com/@MindCoderBd" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></span>
+          <span class="link-copy"><strong>YouTube</strong><span>@MindCoderBd &middot; MindCoder channel</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://rjruet.github.io/" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+          <span class="link-copy"><strong>Owner portfolio</strong><span>rjruet.github.io &middot; Md. Rabiul Alam &mdash; full portfolio</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://github.com/rjruet/compilot-release/releases" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+          <span class="link-copy"><strong>Lekhok releases</strong><span>compilot-release &middot; latest Windows &amp; Android builds</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://github.com/rjruet" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span>
+          <span class="link-copy"><strong>GitHub</strong><span>@rjruet &middot; code &amp; repositories</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+          <span class="link-copy"><strong>LinkedIn</strong><span>Md. Rabiul Alam &middot; professional profile</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://www.facebook.com/mralam1988" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+          <span class="link-copy"><strong>Facebook</strong><span>mralam1988 &middot; personal profile</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+
+      <div class="quick-panel glass">
+        <h3>Downloads &amp; quick links</h3>
+        <div class="quick-grid">
+          <a class="quick-item" id="quickLatest" href="https://github.com/rjruet/compilot-release/releases/tag/v0.1.32-preview" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Latest Lekhok app release</span><small>latest &#8599;</small></a>
+          <a class="quick-item" href="https://github.com/rjruet/compilot-release/releases" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span>All Lekhok releases</span><small>releases &#8599;</small></a>
+          <a class="quick-item" href="https://github.com/rjruet/compilot-release" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span>compilot-release repo</span><small>github &#8599;</small></a>
+          <a class="quick-item" href="https://rjruet.github.io/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>Owner portfolio &mdash; rjruet.github.io</span><small>owner &#8599;</small></a>
+          <a class="quick-item" href="https://www.youtube.com/@MindCoderBd" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg><span>YouTube &mdash; @MindCoderBd</span><small>youtube &#8599;</small></a>
+          <a class="quick-item" href="https://github.com/rjruet?tab=repositories" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>GitHub profile &mdash; rjruet</span><small>github &#8599;</small></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© <span id="year">2026</span> MindCoder · Md. Rabiul Alam · Built with Jekyll · Hosted on GitHub Pages</span>
+      <span><a href="https://rjruet.github.io/" target="_blank" rel="noopener">rjruet.github.io</a> · mindcoderbd.github.io</span>
+    </footer>
+  </main>
+</div>
+
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/release.js' | relative_url }}"></script>
+</body>
+</html>
