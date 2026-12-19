@@ -1160,7 +1160,24 @@ a.cmd-btn{text-decoration:none}
 .site-footer a:hover{color:var(--ink)}
 .flagship-links .btn[hidden]{display:none}
 .avatar-icon img{object-position:50% 50%}
-.portrait-brand{padding:26px}
-.portrait-brand > img{width:100%;aspect-ratio:1/1;object-fit:contain;border-radius:14px;display:block}
-.portrait-brand .portrait-tag{top:14px;left:14px}
-.portrait-brand .portrait-chip{bottom:12px;right:12px}
+.portrait-brand{display:flex;flex-direction:column;align-items:center;gap:18px;padding:22px 22px 20px}
+.portrait-brand .portrait-tag{position:static;align-self:flex-start;box-shadow:none;background:var(--surface-2);border-color:var(--line)}
+.portrait-brand .brand-mark{width:200px;max-width:64%;aspect-ratio:1/1;object-fit:contain;border-radius:22%;display:block;margin:4px 0 2px}
+.portrait-brand .portrait-chip{
+  position:static;
+  align-self:stretch;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:10px 14px;
+  text-align:left;
+  text-decoration:none;
+  box-shadow:none;
+  background:var(--surface-2);
+  border-color:var(--line);
+  transition:border-color .16s var(--ease),background .16s var(--ease);
+}
+.portrait-brand .portrait-chip:hover{border-color:var(--line-strong);background:var(--surface)}
+.portrait-brand .portrait-chip .ico{width:16px;height:16px;color:var(--muted);flex:none}
+.portrait-brand .portrait-chip:hover .ico{color:var(--accent-text)}
