@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MindCoder icon">
+  <rect width="512" height="512" rx="112" fill="#0d3b66"/>
+  <rect x="20" y="20" width="472" height="472" rx="94" fill="none" stroke="#2a5e9e" stroke-width="6"/>
+  <path d="M88 344V168l68 100 68-100v176" fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M403.5 309.5A80 80 0 1 1 403.5 202.5" fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="180" y1="410" x2="332" y2="410" stroke="#e3c07a" stroke-width="16" stroke-linecap="round"/>
+</svg>

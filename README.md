@@ -14,8 +14,9 @@ at [rjruet.github.io](https://rjruet.github.io/).
 | `assets/css/style.css` | Theme shared with rjruet.github.io — solid colours, light + dark |
 | `assets/js/site.js` | Theme toggle, mobile drawer, scroll spy (same script as the portfolio) |
 | `assets/js/release.js` | Refreshes Lekhok download links from the newest app release in [rjruet/compilot-release](https://github.com/rjruet/compilot-release) |
-| `assets/img/photo.jpg` | Profile photo |
-| `assets/img/favicon.svg` | "MC" monogram favicon |
+| `assets/img/icon.svg` | MindCoder "MC" monogram icon — sidebar avatar, mobile bar, hero visual and favicon |
+| `assets/img/icon.png` | 512px raster of the icon — social cards (`og:image`), JSON-LD and apple-touch-icon |
+| `assets/img/favicon.svg` | Same monogram icon used as the browser favicon |
 | `_config.yml` | Site title, description and URL |
 
 ## Lekhok release links
